@@ -73,7 +73,7 @@ const captions={
  S03:['Home','Six tiles include Lights, Shades and Temperature.'],
  S04:['Home','“Attendant Called” appears in gold.'],
  S06:['Volume','Gold buttons indicate muted speakers.'],
- S07:['Seat','One gold seat appears on the left side of the floor plan.'],
+ S07:['Seat','One gold seat appears on the left side of the floorplan.'],
  S08:['Temperature','The mid cabin zone is at 77°F. A slider sets the temperature.'],
  S09:['Temperature','A small gold attendant icon appears at the top right.'],
  S10:['Lights','The selected seat is gold and three active lights are green.'],
@@ -108,7 +108,7 @@ function showEvidence(code,shot){
   const ids=shot?[shot.textContent]:item.dataset.images.split(' ')
   one('#evidence-title').textContent=shot?'What works':item.querySelector('h3').textContent
   one('#observation').textContent=shot?shot.closest('.works').innerText.replace(/^What works/,'').trim():item.querySelector('p').textContent
-  if(code==='7.1')one('#observation').textContent="In my G700 walkthrough, setting up my seat to read without disturbing the person next to me took 8 taps across 6 screens. These selected screenshots show how Home separates the controls by function."
+  if(code==='7.1')one('#observation').textContent="Getting ready to read without disturbing my neighbor took 8 taps across 6 screens in the G700 demo. These four screenshots show how the app separates the controls."
   gallery.replaceChildren()
   for(const id of ids){
     const fig=document.createElement('figure')
